@@ -1,0 +1,45 @@
+import type { SiteConfig } from "#shared/seo";
+
+// Project #12 · Developer & Data · local: http://localhost:4197
+// Set ready: true on a tool once it is built; only ready tools go in the menu and sitemap.
+export const site: SiteConfig = {
+  name: "Developer Code Converters",
+  tagline: "Free Developer Code Converters tools that run in your browser",
+  description: "Developer Code Converters for web and mobile developers: JSON to Zod schema, cURL to fetch/axios/Python, Tailwind-CSS converter, CSV to SQL INSERT, CSV to Markdown table, JSON to TypeScript interfaces, YAML-JSON converter with validation, TOML-JSON converter, XML to JSON, JSON to Go struct, JSON to Rust struct, JSON to Kotlin data class, JSON to Dart model, SQL to MongoDB query, MongoDB query to SQL, Prisma to Drizzle converter, Mongoose schema to Zod, GraphQL to TypeScript types, HTML to JSX, CSS to styled-components, Bootstrap to Tailwind, SQL to Prisma schema, SVG to React/JSX, Excel to JSON. Free tools that run in your browser — your files never leave your device.",
+  url: "https://codeconvert.netlify.app",
+  theme: { accent: "#7b8eea" },
+  tools: [
+    { slug: "", name: "JSON to Zod schema", description: "JSON to Zod schema — Type-safe validation. Free, private and works in your browser; nothing is uploaded." },
+    {
+      slug: "curl-to-fetch-axios-python",
+      name: "cURL to fetch/axios/Python",
+      h1: "cURL to fetch, axios, Python, Go & More",
+      description: "Convert a cURL command to JavaScript fetch, axios, Python requests or httpx, Go, PHP, Java, C# or Rust code instantly. Runs in your browser.",
+      keywords: ["curl to fetch","curl to axios","curl to python","curl to javascript","curl converter","convert curl to code"],
+      lastModified: "2026-12-09",
+      ready: true,
+    },
+    { slug: "tailwind-css-converter", name: "Tailwind-CSS converter", description: "Tailwind-CSS converter — Both directions. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "csv-to-sql-insert", name: "CSV to SQL INSERT", description: "CSV to SQL INSERT — Bulk inserts. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "csv-to-markdown-table", name: "CSV to Markdown table", description: "CSV to Markdown table — Docs-ready tables. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "json-to-typescript-interfaces", name: "JSON to TypeScript interfaces", description: "JSON to TypeScript interfaces — Types from JSON. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "yaml-json-converter-with-validation", name: "YAML-JSON converter with validation", description: "YAML-JSON converter with validation — Both directions. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "toml-json-converter", name: "TOML-JSON converter", description: "TOML-JSON converter — Both directions. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "xml-to-json", name: "XML to JSON", description: "XML to JSON — With attributes. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "json-to-go-struct", name: "JSON to Go struct", description: "JSON to Go struct — Go types. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "json-to-rust-struct", name: "JSON to Rust struct", description: "JSON to Rust struct — Serde-ready. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "json-to-kotlin-data-class", name: "JSON to Kotlin data class", description: "JSON to Kotlin data class — Android models. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "json-to-dart-model", name: "JSON to Dart model", description: "JSON to Dart model — Flutter models. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "sql-to-mongodb-query", name: "SQL to MongoDB query", description: "SQL to MongoDB query — Query translation. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "mongodb-query-to-sql", name: "MongoDB query to SQL", description: "MongoDB query to SQL — Query translation. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "prisma-to-drizzle-converter", name: "Prisma to Drizzle converter", description: "Prisma to Drizzle converter — Schema migration. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "mongoose-schema-to-zod", name: "Mongoose schema to Zod", description: "Mongoose schema to Zod — Validation from models. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "graphql-to-typescript-types", name: "GraphQL to TypeScript types", description: "GraphQL to TypeScript types — Type generation. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "html-to-jsx", name: "HTML to JSX", description: "HTML to JSX — React-ready. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "css-to-styled-components", name: "CSS to styled-components", description: "CSS to styled-components — Component styles. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "bootstrap-to-tailwind", name: "Bootstrap to Tailwind", description: "Bootstrap to Tailwind — Class conversion. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "sql-to-prisma-schema", name: "SQL to Prisma schema", description: "SQL to Prisma schema — From CREATE TABLE. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "svg-to-react-jsx", name: "SVG to React/JSX", description: "SVG to React/JSX — Component output. Free, private and works in your browser; nothing is uploaded." },
+    { slug: "excel-to-json", name: "Excel to JSON", description: "Excel to JSON — Upload sheet, get JSON. Free, private and works in your browser; nothing is uploaded." },
+  ],
+};
