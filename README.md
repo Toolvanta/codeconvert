@@ -1,4 +1,4 @@
-# Developer Code Converters (codeconvert.netlify.app)
+# Developer Code Converters (toolvanta-codeconvert.netlify.app)
 
 Developer Code Converters is a set of 24 browser-only converters that turn one shape of code or data into another: a cURL command into fetch or Python, JSON into Zod, TypeScript, Go, Rust, Kotlin or Dart types, SQL into MongoDB or Prisma, HTML and SVG into JSX, and more. It is for web and mobile developers who paste a snippet, want correct, idiomatic output for their stack, and do not want to send API keys or company schemas to a server. This README is the build prompt: an AI agent given only this file must be able to finish the site to the standard described here.
 
@@ -7,9 +7,9 @@ Developer Code Converters is a set of 24 browser-only converters that turn one s
 | Item | Value |
 |---|---|
 | Folder | `.` (repo root) |
-| Live URL | https://codeconvert.netlify.app |
+| Live URL | https://toolvanta-codeconvert.netlify.app |
 | Category | C. Developer & Data |
-| Sister projects | CSV Toolkit (csvbench.netlify.app, folder `apps/csvtoolkit`), JSON & Data Converter (jsonbench.netlify.app, folder `apps/jsonstudio`), Developer and Text Utilities (devutils.netlify.app), SEO Toolkit (seokit.netlify.app) |
+| Sister projects | CSV Toolkit (csvbench.netlify.app, folder `apps/csvtoolkit`), JSON & Data Converter (jsonbench.netlify.app, folder `apps/jsonstudio`), Developer and Text Utilities (toolvanta-devutils.netlify.app), SEO Toolkit (seokit.netlify.app) |
 | Local dev port | 4197 (`npm run dev`, `next dev -p 4197`) |
 | Tools ready | 1 of 24 (cURL to fetch/axios/Python). The home tool, JSON to Zod schema, and 22 others are coming soon |
 | Audience 1: frontend and full-stack developers | React, Next.js and Node developers who copy a request out of Chrome DevTools, need types for an API response, or move markup and styles between React, Tailwind and plain CSS |
@@ -20,7 +20,7 @@ Developer Code Converters is a set of 24 browser-only converters that turn one s
 
 ## 2. Prompt for the AI agent
 
-You are building Developer Code Converters at codeconvert.netlify.app, a Next.js static-export site in the monorepo folder `.` (repo root). It holds 24 converters. One is finished (cURL to fetch/axios/Python at `/curl-to-fetch-axios-python/`); the other 23 are specified in section 3 of this README. Your goal is to finish every tool so that each one is the converter a developer bookmarks and returns to.
+You are building Developer Code Converters at toolvanta-codeconvert.netlify.app, a Next.js static-export site in the monorepo folder `.` (repo root). It holds 24 converters. One is finished (cURL to fetch/axios/Python at `/curl-to-fetch-axios-python/`); the other 23 are specified in section 3 of this README. Your goal is to finish every tool so that each one is the converter a developer bookmarks and returns to.
 
 The users are developers in the middle of a task. They paste a cURL command copied from DevTools, a JSON response from a staging API, a `CREATE TABLE` from a migration, or a block of HTML from a design handoff. They want output that compiles first time in their language, follows that language's conventions (Go field tags, Rust serde attributes, Kotlin `@SerialName`, Dart `fromJson`), and tells them plainly about anything that could not be converted. Many of them paste private material: tokens, internal URLs, customer data. That is why nothing may leave the browser.
 
@@ -972,4 +972,4 @@ Titles are 60 characters or fewer and descriptions 140 to 160; the counts in bra
 
 **Deployment**
 
-- [ ] Deployed to https://codeconvert.netlify.app with security and cache headers active, and verified in Search Console and Bing Webmaster.
+- [ ] Deployed to https://toolvanta-codeconvert.netlify.app with security and cache headers active, and verified in Search Console and Bing Webmaster.

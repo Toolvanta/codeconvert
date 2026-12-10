@@ -6,7 +6,7 @@ export const site: SiteConfig = {
   name: "Developer Code Converters",
   tagline: "Free Developer Code Converters tools that run in your browser",
   description: "Developer Code Converters for web and mobile developers: JSON to Zod schema, cURL to fetch/axios/Python, Tailwind-CSS converter, CSV to SQL INSERT, CSV to Markdown table, JSON to TypeScript interfaces, YAML-JSON converter with validation, TOML-JSON converter, XML to JSON, JSON to Go struct, JSON to Rust struct, JSON to Kotlin data class, JSON to Dart model, SQL to MongoDB query, MongoDB query to SQL, Prisma to Drizzle converter, Mongoose schema to Zod, GraphQL to TypeScript types, HTML to JSX, CSS to styled-components, Bootstrap to Tailwind, SQL to Prisma schema, SVG to React/JSX, Excel to JSON. Free tools that run in your browser — your files never leave your device.",
-  url: "https://codeconvert.netlify.app",
+  url: "https://toolvanta-codeconvert.netlify.app",
   theme: { accent: "#7b8eea" },
   tools: [
     { slug: "", name: "JSON to Zod schema", description: "JSON to Zod schema — Type-safe validation. Free, private and works in your browser; nothing is uploaded." },
